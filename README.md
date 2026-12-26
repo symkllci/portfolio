@@ -90,5 +90,5 @@ Bu proje kendi kişisel portfolyo sitem olarak hazırlanmıştır. Kaynak kodu, 
 
 - Web sitesi: [seymakelleci.com](https://seymakelleci.com)
 - GitHub: [@symkllci](https://github.com/symkllci)
-- LinkedIn: [Şeyma Kelleci](https://www.linkedin.com/in/%C5%9Feyma-k-411530249)
+- LinkedIn: [Şeyma Kelleci](https://www.linkedin.com/in/seymakelleci)
 - Instagram: [@sheymacodding](https://www.instagram.com/sheymacodding/)
