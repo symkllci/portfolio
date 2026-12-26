@@ -2,8 +2,6 @@
 
 **ASP.NET Core 10 MVC** ve **C#** ile sıfırdan geliştirdiğim kişisel portfolyo sitem. Kod yazmadan tüm içeriği yönetebilmem için kendi yaptığım bir admin paneli var.
 
-[English](README.md)
-
 **Canlı site:** [seymakelleci.com](https://seymakelleci.com)
 
 > Hazır tema yok, hazır CMS yok: site, veritabanı şemasından yayına almaya, güvenlik başlıklarından SEO'ya kadar her adımı kapsıyor.
